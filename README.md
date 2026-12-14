@@ -65,7 +65,7 @@
 
 ### 2. 철학
 
-- **[비교철학](culture/philosophy/README.md)** — 여러 지역과 시대의 철학이 던진 물음과 답을 나란히 읽기
+- **[비교철학](culture/philosophy/README.md)** — 여러 지역과 시대의 철학 전통을 간추려 살피는 개관
 - **[서양철학](culture/western-philosophy/README.md)** — 고대 그리스·로마부터 중세·근대·현대까지 지식, 윤리, 정치에 관한 질문의 변화
 - **[아랍페르시아철학](culture/arabic-persian-philosophy/README.md)** — 아랍어·페르시아어권의 번역과 주석 전통, 이성·계시·윤리에 관한 논쟁
 - **인도·중국철학** — 베다와 우파니샤드, 인도 여러 학파의 논의와 제자백가에서 유교·도가·불교, 근현대 사상까지
