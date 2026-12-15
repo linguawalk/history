@@ -71,7 +71,7 @@
 - **[아랍페르시아철학](culture/arabic-persian-philosophy/README.md)** — 아랍어·페르시아어권의 번역과 주석 전통, 이성·계시·윤리에 관한 논쟁
 - **[인도·중국철학](culture/india-china-philosophy/README.md)** — 베다와 우파니샤드, 인도 여러 학파의 논의와 제자백가에서 유교·도가·불교, 근현대 사상까지
 - **[한국철학](culture/korean-philosophy/README.md)** — 삼국·고려의 불교 사상에서 조선의 성리학과 실학, 동학과 근현대 사상까지
-- **기타철학** — 일본·아프리카·아메리카 등 여러 지역의 철학 전통과 지역 간 교류
+- **[기타철학](culture/other-philosophy/README.md)** — 일본·아프리카·아메리카 등 여러 지역의 철학 전통과 지역 간 교류
 
 ### 3. 종교
 
