@@ -109,7 +109,7 @@
 - **[베네룩스문학](culture/benelux-literature/README.md)** — 네덜란드어·플랑드르 문학과 벨기에의 프랑스어 문학, 룩셈부르크 (전체 6장 60절 집필 완료)
 - **[독일어권문학](culture/german-literature/README.md)** — 독일·오스트리아·스위스의 문학 운동과 사회 변화, 프라하의 독일어 작가 포함 (전체 6장 60절 집필 완료)
 - **[중부유럽문학](culture/central-european-literature/README.md)** — 체코, 슬로바키아, 폴란드, 헝가리 문학의 전개와 역사의 격변 (전체 6장 60절 집필 완료)
-- **[북유럽문학](culture/nordic-literature/README.md)** — 아이슬란드 사가와 덴마크·노르웨이·스웨덴·핀란드 문학, 유럽 문학권과의 교류와 번역 (집필 중, 1장 10절 완료)
+- **[북유럽문학](culture/nordic-literature/README.md)** — 아이슬란드 사가와 덴마크·노르웨이·스웨덴·핀란드 문학, 유럽 문학권과의 교류와 번역 (집필 중, 2장 20절 완료)
 
 ### 6. 유럽 문학 2
 
