@@ -118,7 +118,7 @@
 - **[이탈리아문학](culture/italian-literature/README.md)** — 단테와 르네상스에서 근현대 소설과 시까지 (전체 6장 60절 집필 완료)
 - **[그리스·발칸문학](culture/greek-balkan-literature/README.md)** — 근대 그리스어 문학(카바피스, 카잔차키스)과 세르비아·크로아티아·슬로베니아·보스니아·몬테네그로·북마케도니아·코소보 등 옛 유고슬라비아 지역의 문학 (전체 6장 60절 집필 완료)
 - **[러시아문학](culture/russian-literature/README.md)** — 러시아어 문학의 고전과 소련 시기, 오늘의 작가 (전체 6장 60절 집필 완료)
-- **[동유럽문학](culture/eastern-european-literature/README.md)** — 우크라이나, 루마니아, 불가리아, 알바니아, 발트 여러 언어 문학과 사회·정치 변화 (집필 중, 2장 20절 완료)
+- **[동유럽문학](culture/eastern-european-literature/README.md)** — 우크라이나, 루마니아, 불가리아, 알바니아, 발트 여러 언어 문학과 사회·정치 변화 (집필 중, 3장 30절 완료)
 
 ### 7. 아시아·오세아니아 문학 1
 
