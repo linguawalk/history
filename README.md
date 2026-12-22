@@ -83,14 +83,14 @@
 
 ### 4. 민속
 
-[민속 전체 목차](folklore/README.md) · 소과정별 6장 60절, 총 360절 계획
+[민속 전체 목차](folklore/README.md) · 소과정별 6장 60절, 총 360절 완결
 
 - **[전래동화](culture/folklore/README.md)** — 세계 각 지역의 이야기꾼이 전해 온 옛이야기와 그 속의 생활 풍속 (6장 60절 완결)
 - **[전설](folklore/legends/README.md)** — 산과 강, 마을 이름과 역사 속 인물에 얽힌 이야기 (6장 60절 완결)
 - **[요괴와 괴물](folklore/monsters/README.md)** — 지역마다 다른 상상 속 존재의 모습과 그들을 만난 사람들의 이야기 (6장 60절 완결)
 - **[민간신앙](folklore/beliefs/README.md)** — 집과 마을을 지키는 신, 자연에 깃든 정령과 사람들의 기원 (6장 60절 완결)
 - **[미신과 금기](folklore/superstitions/README.md)** — 길흉을 점치는 징조와 일상에서 삼가던 말과 행동 (6장 60절 완결)
-- **[속담과 지혜](folklore/proverbs/README.md)** — 세대의 경험을 짧은 말에 담아 전하는 방식과 속담이 쓰이는 장면 (5장 50절 공개)
+- **[속담과 지혜](folklore/proverbs/README.md)** — 세대의 경험을 짧은 말에 담아 전하는 방식과 속담이 쓰이는 장면 (6장 60절 완결)
 
 ### 5. 문학1
 
