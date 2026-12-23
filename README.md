@@ -125,7 +125,7 @@
 - **[한국문학](culture/korean-literature/README.md)** — 구비문학과 고전문학에서 근현대 문학까지 (집필 완료, 6장 60절)
 - **[일본문학](culture/japanese-literature/README.md)** — 고전 서사와 시가에서 근현대 문학까지 (집필 완료, 6장 60절)
 - **[중국문학](culture/chinese-literature/README.md)** — 중국어 문학의 고전 장르와 근현대 문학의 변화 (집필 완료, 6장 60절)
-- **[동남아시아문학](culture/southeast-asian-literature/README.md)** — 베트남, 태국, 인도네시아, 필리핀 등의 구전 서사와 근현대 문학 (집필 중, 2장 20절 완료)
+- **[동남아시아문학](culture/southeast-asian-literature/README.md)** — 베트남, 태국, 인도네시아, 필리핀 등의 구전 서사와 근현대 문학 (집필 중, 3장 30절 완료)
 - **오세아니아문학** — 호주, 뉴질랜드와 마오리, 태평양 섬의 구전 신화와 현대문학
 
 ### 8. 아시아·오세아니아 문학 2
