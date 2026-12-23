@@ -19,7 +19,7 @@
 
 - 모든 절을 읽을 수 있다.
 - 각 절의 설명 본문은 공백 포함 3,500자 이상으로 쓴다.
-- 영국과 아일랜드의 문학은 [영국·아일랜드문학](../british-irish-literature/README.md)에서 다룬다.
+- 영국과 아일랜드의 문학은 [영국·아일랜드문학](../../05-european-literature-1/british-irish-literature/README.md)에서 다룬다.
 
 ## 1장 · 식민지 시대에서 세기말까지 · 새로운 땅의 목소리
 
