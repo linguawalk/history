@@ -143,7 +143,7 @@
 - **[스페인어권 라틴아메리카문학](09-american-literature/latin-american-literature/README.md)** — 식민 시대의 글에서 멕시코와 남아메리카의 근현대 소설과 시까지 (집필 완료, 60절)
 - **[브라질문학](09-american-literature/brazilian-literature/README.md)** — 포르투갈어로 쓰인 브라질 문학의 전개와 사회 변화 (집필 완료, 60절)
 - **[카리브문학](09-american-literature/caribbean-literature/README.md)** — 영어, 프랑스어, 스페인어로 쓰인 카리브 문학과 식민·노예제의 기억 (집필 완료, 60절)
-- **[원주민 구비문학과 현대문학](09-american-literature/indigenous-literature/README.md)** — 북아메리카와 중남아메리카 원주민의 구전 서사와 현대 작가들 (집필 중, 40절 완료)
+- **[원주민 구비문학과 현대문학](09-american-literature/indigenous-literature/README.md)** — 북아메리카와 중남아메리카 원주민의 구전 서사와 현대 작가들 (집필 중, 50절 완료)
 
 ### 10. 아프리카 문학
 
