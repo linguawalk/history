@@ -122,19 +122,19 @@
 
 ### 7. 아시아·오세아니아 문학 1
 
-- **[한국문학](culture/korean-literature/README.md)** — 구비문학과 고전문학에서 근현대 문학까지 (집필 완료, 6장 60절)
-- **[일본문학](culture/japanese-literature/README.md)** — 고전 서사와 시가에서 근현대 문학까지 (집필 완료, 6장 60절)
-- **[중국문학](culture/chinese-literature/README.md)** — 중국어 문학의 고전 장르와 근현대 문학의 변화 (집필 완료, 6장 60절)
-- **[동남아시아문학](culture/southeast-asian-literature/README.md)** — 베트남, 태국, 인도네시아, 필리핀 등의 구전 서사와 근현대 문학 (집필 완료, 6장 60절)
-- **[오세아니아문학](culture/oceanian-literature/README.md)** — 호주, 뉴질랜드와 마오리, 태평양 섬의 구전 신화와 현대문학 (집필 완료, 6장 60절)
+- **[한국문학](07-asian-oceanian-literature-1/korean-literature/README.md)** — 구비문학과 고전문학에서 근현대 문학까지 (집필 완료, 6장 60절)
+- **[일본문학](07-asian-oceanian-literature-1/japanese-literature/README.md)** — 고전 서사와 시가에서 근현대 문학까지 (집필 완료, 6장 60절)
+- **[중국문학](07-asian-oceanian-literature-1/chinese-literature/README.md)** — 중국어 문학의 고전 장르와 근현대 문학의 변화 (집필 완료, 6장 60절)
+- **[동남아시아문학](07-asian-oceanian-literature-1/southeast-asian-literature/README.md)** — 베트남, 태국, 인도네시아, 필리핀 등의 구전 서사와 근현대 문학 (집필 완료, 6장 60절)
+- **[오세아니아문학](07-asian-oceanian-literature-1/oceanian-literature/README.md)** — 호주, 뉴질랜드와 마오리, 태평양 섬의 구전 신화와 현대문학 (집필 완료, 6장 60절)
 
 ### 8. 아시아·오세아니아 문학 2
 
-- **[인도문학](culture/indian-literature/README.md)** — 산스크리트 서사시와 고전에서 힌디·벵골·타밀 등 인도 여러 언어의 근현대 문학까지 (집필 완료, 6장 60절)
-- **[남아시아문학](culture/south-asian-literature/README.md)** — 인도 밖의 파키스탄(우르두어), 방글라데시, 스리랑카, 네팔의 문학 (집필 완료, 6장 60절)
-- **[아랍문학](culture/arabic-literature/README.md)** — 고전 시와 『천일야화』, 근대 부흥에서 서아시아 아랍어 문학의 오늘까지 (집필 완료, 6장 60절)
-- **[페르시아문학](culture/persian-literature/README.md)** — 이란·아프가니스탄·타지키스탄의 페르시아어 시와 산문, 고전에서 근현대까지 (집필 완료, 6장 60절)
-- **[튀르크·중앙아시아문학](culture/turkic-central-asian-literature/README.md)** — 오스만과 튀르키예 문학, 카자흐·우즈벡·키르기스 등 튀르크계 문학과 몽골의 초원 서사 전통 (집필 완료, 6장 60절)
+- **[인도문학](08-asian-oceanian-literature-2/indian-literature/README.md)** — 산스크리트 서사시와 고전에서 힌디·벵골·타밀 등 인도 여러 언어의 근현대 문학까지 (집필 완료, 6장 60절)
+- **[남아시아문학](08-asian-oceanian-literature-2/south-asian-literature/README.md)** — 인도 밖의 파키스탄(우르두어), 방글라데시, 스리랑카, 네팔의 문학 (집필 완료, 6장 60절)
+- **[아랍문학](08-asian-oceanian-literature-2/arabic-literature/README.md)** — 고전 시와 『천일야화』, 근대 부흥에서 서아시아 아랍어 문학의 오늘까지 (집필 완료, 6장 60절)
+- **[페르시아문학](08-asian-oceanian-literature-2/persian-literature/README.md)** — 이란·아프가니스탄·타지키스탄의 페르시아어 시와 산문, 고전에서 근현대까지 (집필 완료, 6장 60절)
+- **[튀르크·중앙아시아문학](08-asian-oceanian-literature-2/turkic-central-asian-literature/README.md)** — 오스만과 튀르키예 문학, 카자흐·우즈벡·키르기스 등 튀르크계 문학과 몽골의 초원 서사 전통 (집필 완료, 6장 60절)
 
 ### 9. 아메리카 문학
 
