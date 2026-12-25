@@ -141,7 +141,7 @@
 - **[미국문학](09-american-literature/american-literature/README.md)** — 식민지 시대의 글에서 20세기 소설과 시까지 미국 문학의 성장 (집필 완료, 60절)
 - **[캐나다문학](09-american-literature/canadian-literature/README.md)** — 영어와 프랑스어로 쓰인 캐나다 문학과 이민자·원주민의 목소리 (집필 완료, 60절)
 - **[스페인어권 라틴아메리카문학](09-american-literature/latin-american-literature/README.md)** — 식민 시대의 글에서 멕시코와 남아메리카의 근현대 소설과 시까지 (집필 완료, 60절)
-- **[브라질문학](09-american-literature/brazilian-literature/README.md)** — 포르투갈어로 쓰인 브라질 문학의 전개와 사회 변화 (집필 중, 1장 10절 완료)
+- **[브라질문학](09-american-literature/brazilian-literature/README.md)** — 포르투갈어로 쓰인 브라질 문학의 전개와 사회 변화 (집필 중, 2장 20절 완료)
 - **카리브문학** — 영어, 프랑스어, 스페인어로 쓰인 카리브 문학과 식민·노예제의 기억
 - **원주민 구비문학과 현대문학** — 북아메리카와 중남아메리카 원주민의 구전 서사와 현대 작가들
 
