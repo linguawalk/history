@@ -3,3 +3,4 @@
 [역사전문가 과정](../README.md)
 
 - [아메리카 문학 · 미국문학](american-literature/README.md)
+- [아메리카 문학 · 캐나다문학](canadian-literature/README.md)
