@@ -150,7 +150,7 @@
 - **[영어권 아프리카문학](10-african-literature/english-african-literature/README.md)** — 영어로 쓰인 서아프리카·동아프리카·남아프리카의 소설, 시, 희곡 (집필 완료, 60절)
 - **[프랑스어권 아프리카문학](10-african-literature/francophone-african-literature/README.md)** — 네그리튀드와 마그레브·서아프리카·중앙아프리카의 프랑스어 문학 (집필 완료, 60절)
 - **[포르투갈어권 아프리카문학](10-african-literature/portuguese-african-literature/README.md)** — 앙골라, 모잠비크, 카보베르데 등 포르투갈어로 쓰인 문학과 독립의 기억 (집필 완료, 60절)
-- **[아프리카어권 문학](10-african-literature/african-language-literature/README.md)** — 구전 서사와 이야기꾼, 스와힐리어·하우사어·요루바어·줄루어 등 아프리카 언어로 쓰인 문학 (집필 중, 20절 완료)
+- **[아프리카어권 문학](10-african-literature/african-language-literature/README.md)** — 구전 서사와 이야기꾼, 스와힐리어·하우사어·요루바어·줄루어 등 아프리카 언어로 쓰인 문학 (집필 중, 30절 완료)
 - **아랍어권 아프리카문학** — 이집트, 수단, 마그레브에서 아랍어로 쓰인 근현대 시와 소설
 
 ### 11. 문학 형식
