@@ -3,7 +3,7 @@
 [역사전문가 과정](../README.md)
 
 - [회화 · 6장 60절](painting/README.md) — 6장 60절 공개 (집필 완료)
-- [조각 · 6장 60절](sculpture/README.md) — 1장 10절 공개
+- [조각 · 6장 60절](sculpture/README.md) — 2장 20절 공개
 - 드로잉
 - 공예
 - 판화
