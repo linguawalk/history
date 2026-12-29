@@ -5,5 +5,5 @@
 - [회화 · 6장 60절](painting/README.md) — 6장 60절 공개 (집필 완료)
 - [조각 · 6장 60절](sculpture/README.md) — 6장 60절 공개 (집필 완료)
 - [드로잉 · 6장 60절](drawing/README.md) — 6장 60절 공개
-- [공예 · 6장 60절](craft/README.md) — 1장 10절 공개
+- [공예 · 6장 60절](craft/README.md) — 2장 20절 공개
 - 판화
