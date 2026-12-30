@@ -6,4 +6,4 @@
 - [조각 · 6장 60절](sculpture/README.md) — 6장 60절 공개 (집필 완료)
 - [드로잉 · 6장 60절](drawing/README.md) — 6장 60절 공개
 - [공예 · 6장 60절](craft/README.md) — 6장 60절 공개 (완결)
-- [판화 · 6장 60절](printmaking/README.md) — 5장 50절 공개
+- [판화 · 6장 60절](printmaking/README.md) — 6장 60절 공개 (집필 완료)
