@@ -168,7 +168,7 @@
 - **[과학소설(SF)](12-genre-literature/scifi/README.md)** — 『해저 2만 리』와 『타임머신』에서 과학적 상상으로 탐색하는 문명과 사회 (집필 완료, 60절)
 - **[판타지문학](12-genre-literature/fantasy/README.md)** — 『반지의 제왕』과 『나니아 연대기』의 세계를 움직이는 규칙과 모험의 구조 (집필 완료, 60절)
 - **[아동문학](12-genre-literature/children/README.md)** — 『피노키오』와 『빨간 머리 앤』에서 어린이의 눈으로 바라본 성장과 가족 (집필 완료, 60절)
-- **[역사소설](12-genre-literature/historical/README.md)** — 『삼총사』와 『아이반호』에서 실제 역사와 허구가 만나 과거의 사람과 사건을 되살리는 방식 (집필 중, 20절 완료)
+- **[역사소설](12-genre-literature/historical/README.md)** — 『삼총사』와 『아이반호』에서 실제 역사와 허구가 만나 과거의 사람과 사건을 되살리는 방식 (집필 중, 30절 완료)
 
 ### 13. 공연예술
 
