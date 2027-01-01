@@ -2,7 +2,7 @@
 
 [역사전문가 과정](../README.md)
 
-- [사진 · 6장 60절](photography/README.md) — 5장 50절 공개
+- [사진 · 6장 60절](photography/README.md) — 6장 60절 공개 완료
 - 디자인 — 집필 예정
 - 만화 — 집필 예정
 - 패션 — 집필 예정
